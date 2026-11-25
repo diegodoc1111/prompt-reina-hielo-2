@@ -1,0 +1,219 @@
+PROMPTS DE CADA ESCENA DE «LA REINA DEL HIELO Y YO 2» (@soydiegoosorio)
+CÓMO USARLOS: pégale este archivo a Claude Code (con Higgsfield conectado) y dile "haz este video con mi clon".
+Image 1 = tu ficha con el vestuario (Claude la crea con GPT Image 2.6) · Image 2 = una foto de tu cara ·
+Image 3 = la ficha de la reina · Image 4 = la ficha de la princesa rival (escenas 1, 2, 3, 5 y 6) o la del muñeco de
+nieve (escena 7) · Image 5 = la ficha del muñeco de nieve (escenas 5 y 6).
+OJO con la ESCENA 4: ahí no salen ni tú ni la reina. Solo lleva dos imágenes (Image 1 = la princesa, Image 2 = el
+muñeco de nieve) y usa el BLOQUE BASE CORTO, que está más abajo.
+Seedance 2.5 en Higgsfield: 9:16, 480p, con audio, una generación por escena. Cambia [YOUR LOOK] por cómo eres tú.
+Cada escena = BLOQUE BASE + su texto.
+Duraciones: 6, 6, 6, 4, 8, 6 y 8 segundos. Costo de todo el video: 3,05 dólares en créditos, contando las escenas
+que repetí.
+Las escenas están escritas como comedia de película familiar a propósito: así el filtro de Higgsfield no las rechaza.
+La escena 5 es el ejemplo: con palabras duras la rechazó; con estas (obra de teatro infantil, cuerda suave, indignada)
+pasó a la primera.
+Los personajes son inventados: las fichas piden que no se parezcan a los de ninguna película.
+
+==============================================================================
+TU FICHA (GPT Image 2.6, 16:9, con 3 fotos tuyas)
+==============================================================================
+
+SUBJECT: A premium three-panel character reference sheet of one man in an original winter-king costume, 16:9 overall, shot like an official costume-department reference photo for a major Hollywood film. Real high-resolution photography of a real person in a real, practical, hand-made costume: completely photorealistic, not illustration, not CGI.
+
+HIS FACE: EXACTLY the man of images 1, 2 and 3 (the same person): his exact face, identity, age and features; [YOUR LOOK: glasses or not, hair, beard]; a calm, confident, slightly mischievous expression. Take only his face, hair and identity from the photos, not his clothes or background.
+
+SKIN REALISM: real, untouched adult skin with visible pores, natural tone, fine lines; no makeup, no filters, no beauty smoothing; never plastic or airbrushed.
+
+HIS BUILD: about 1.90 m tall, fit but LEAN and slim, NOT muscular, NOT bulky, normal arms; head and face naturally sized. A relaxed, confident stance.
+
+THE COSTUME (an original design, identical in every panel), real fabrics, lightly worn:
+- A long, tailored coat of deep MIDNIGHT-BLUE wool that reaches the knees, closed at the front with a row of small silver buttons, with fine SILVER embroidery of frost patterns along the front edges and the cuffs.
+- A wide collar of soft silver-grey fur on the shoulders.
+- Under the coat, a dark charcoal high-necked shirt.
+- Slim dark charcoal trousers tucked into tall polished black leather boots.
+- Black leather gloves.
+- A plain silver brooch shaped like a simple six-pointed snowflake on the left side of the chest.
+- NO crown, NO hat, NO cape, NO weapon: his short dark hair is uncovered. No letters or logos anywhere.
+
+KEY RULES: one man, the same face, build and costume in all three panels. Mouth closed, a calm half-smile. Tack-sharp: eyes, wool weave, fur and silver embroidery crisply resolved. True, natural skin tone.
+
+LAYOUT (exactly this structure): three EQUAL-WIDTH vertical panels side by side, separated by very thin, faint light-grey dividing lines, the same seamless neutral mid-grey background through all three.
+- PANEL 1 (left): full body, straight-on FRONT view, standing centred and upright, feet about shoulder-width apart, arms relaxed at his sides. The top of his head about 6% below the top edge; his feet about 4% above the bottom edge, with a soft contact shadow. Eyes to the camera.
+- PANEL 2 (centre): full body, straight-on BACK view: the same height, position and scale, as if he simply turned around.
+- PANEL 3 (right): a tight CHEST-UP portrait, straight on: his head and shoulders filling the panel, cut at mid-chest, the fur collar and the snowflake brooch visible. The sharpest panel.
+
+COLOUR AND LIGHT: daylight-balanced studio light, neutral white balance, true-to-life colour; a large, soft key light from the front and slightly above; one seamless NEUTRAL mid-grey studio paper sweep.
+
+BANS: No crown, no hat, no cape, no weapon. No resemblance to any existing film, TV, comic, cartoon or game character or costume. No glowing effects, no CGI. Panel 2 is a BACK view, not a profile. No cropped head or feet in Panels 1 and 2. No text, no letters, no logos.
+
+==============================================================================
+FICHA DE LA REINA (GPT Image 2.6, 16:9)
+==============================================================================
+
+A premium three-panel character reference sheet of one woman, an ice queen, 16:9 overall, shot like an official costume-department reference photo for a major live-action fantasy film. Real high-resolution photography of a real person in a real, hand-made gown: completely photorealistic, not illustration, not CGI.
+
+HER FACE AND HAIR (identical in every panel): a beautiful woman of about twenty-five with a soft round face, fair porcelain skin with a light natural blush, big blue eyes, full pink lips and a knowing, mischievous little smile. Very light PLATINUM-BLONDE hair, soft and wavy, swept back from the forehead with volume and gathered into one thick, loose braid that falls over her left shoulder, with a few loose wavy strands framing her face. On top of her head, a small delicate SILVER TIARA with tiny clear crystals.
+
+HER GOWN (identical in every panel): a long PALE ICE-BLUE gown completely covered in tiny shimmering sequins and crystals, with a fitted bodice, a modest square neckline that sits high on the chest, long sheer ice-blue sleeves sparkling with crystals down to the wrists, and a full, floor-length skirt of layered tulle that glitters like frost. No cape. Her shoulders, chest and arms are covered.
+
+REALISM: real skin with fine texture, real hair, real fabric and real sequins catching the light. Elegant and regal, with the confident look of a queen who always gets her way.
+
+LAYOUT (exactly this structure): three EQUAL-WIDTH vertical panels side by side, separated by very thin, faint light-grey dividing lines, the same seamless neutral mid-grey background through all three.
+- PANEL 1 (left): full body, straight-on FRONT view, standing upright, hands relaxed in front of her skirt; head near the top edge, the hem of the skirt near the bottom edge.
+- PANEL 2 (centre): full body, straight-on BACK view: the braid, the back of the gown and the skirt.
+- PANEL 3 (right): a tight CHEST-UP portrait, straight on: her face, tiara, braid and the neckline of the gown. The sharpest panel.
+
+COLOUR AND LIGHT: daylight-balanced studio light, neutral white balance, a large soft key light from the front; one seamless NEUTRAL mid-grey studio paper sweep.
+
+BANS: No cape, no gloves, no wand, no snowflake logos. No low neckline, no bare shoulders. No glowing magic effects, no CGI, no cartoon look. No text, no letters, no logos.
+
+==============================================================================
+FICHA DE LA PRINCESA RIVAL (GPT Image 2.6, 9:16)
+==============================================================================
+
+A full-body character reference photo, vertical 9:16, photorealistic, like a costume reference for a major live-action fairy-tale film: an original desert princess who travels on a flying carpet. A pretty young woman of about twenty-two with warm olive skin, big dark eyes, a proud and slightly spoiled expression, and very long thick BLACK wavy hair gathered into one high ponytail held by two gold bands. She wears an original outfit of SAFFRON-ORANGE and gold: a long-sleeved saffron-orange silk tunic with gold embroidery, a modest high round neckline, a wide gold sash at the waist, loose saffron-orange silk trousers gathered at the ankles, and flat gold slippers; large gold hoop earrings. Her shoulders, chest, stomach and arms are fully covered. Standing relaxed, facing the camera, one hand on her hip. Plain neutral mid-grey seamless studio background, soft even light, sharp focus, real skin texture, real hair, real fabric. An invented person: no resemblance to any existing film, TV, cartoon or game character. No turquoise or teal clothes, no bare midriff, no tiara, no animal companion. No text, no logos.
+
+==============================================================================
+FICHA DEL MUÑECO DE NIEVE (GPT Image 2.6, 9:16)
+==============================================================================
+
+A full-body character reference photo, vertical 9:16, photorealistic, like a practical-effects creature reference for a major live-action fantasy film: a living SNOWMAN sidekick, about one metre tall, made of three round balls of real packed snow with a slightly rough, sparkling snow texture. A classic carrot nose, a smile made of small black coal pieces, three black coal buttons down the front, two thin dark twig arms. He wears big, cool BLACK SUNGLASSES and stands with the cocky attitude of a tiny bodyguard. Real snow, real carrot, real coal. Plain neutral mid-grey seamless studio background, soft even light, sharp focus. An ordinary classic snowman: no resemblance to any existing film, TV, cartoon or game snowman. No buck teeth, no twig hair on the head, no hat, no scarf. No text, no logos.
+
+==============================================================================
+BLOQUE BASE (va arriba de CADA escena, menos la 4)
+==============================================================================
+
+A shot from a funny, glossy, big-budget live-action fairy-tale comedy set in the modern world: an ice queen and her partner, the winter king, are a couple in love and partners in mischief; together they are THE COOL BAD KIDS of the fairy-tale world: stylish, smug, unbothered troublemakers who play elegant pranks on a rival princess and always win. Photorealistic cinematic live-action footage of real people in real places, vertical 9:16. Playful and mischievous like a family film, never dark: nobody is ever hurt.
+
+Every person moves like a real human being filmed in real life, at natural real-life speed: real footsteps and weight shifts, relaxed shoulders, hands and fingers that work, breathing, blinking, clothes and hair that move. Nobody slides, glides or moves like a puppet or a video-game character. Nothing is sped up.
+
+=== THE HERO: IDENTITY AND COSTUME LOCK (the most important rule) ===
+THE HERO is EXACTLY the man in IMAGE 1 (his costume reference sheet), with the face of IMAGE 2.
+- FACE (exactly image 2): his exact face; [YOUR LOOK: glasses or not, hair, beard]; real skin with visible pores. His head is always uncovered: no hat, no crown.
+- COSTUME (exactly image 1, never changed): a long, tailored coat of deep MIDNIGHT-BLUE wool to the knees, closed with small silver buttons, with fine silver frost embroidery on the front edges and cuffs; a wide collar of silver-grey fur; a dark charcoal high-necked shirt; slim dark trousers tucked into tall black leather boots; black leather gloves; a silver snowflake brooch on the chest.
+- BODY: tall (about 1.90 m), fit but lean and slim, natural proportions.
+
+=== THE QUEEN: IDENTITY AND COSTUME LOCK ===
+THE QUEEN is EXACTLY the woman in IMAGE 3 (her reference sheet), always the same woman: about twenty-five, a soft round face, fair skin, big blue eyes, very light PLATINUM-BLONDE wavy hair gathered into one thick loose braid over her left shoulder, a small silver tiara. She always wears the same long PALE ICE-BLUE gown covered in tiny shimmering sequins, with a modest square neckline that sits high on the chest, long sheer sparkling sleeves to the wrists and a full floor-length skirt. Her shoulders, chest and arms are always covered. She has ice magic: with a small, elegant flick of her hand she makes clean, beautiful, harmless ice appear.
+
+=== THE TWO OF THEM ===
+They are a real couple, deeply in love, and the coolest, most stylish troublemakers in town: the bad kids everybody secretly wants to be. ATTITUDE (very important): effortless cool, like the two leads of a slick heist movie or a fashion campaign. Slow, confident, economical movements; chins slightly up; smirks, raised eyebrows and knowing side glances instead of big goofy laughs; they never look silly, clumsy, cute, surprised or flustered, and they never pull funny faces. THE HERO in particular is always composed, sharp and charismatic: a calm half smile, steady eyes, relaxed shoulders. Their faces and clothes stay clean and immaculate at all times: nothing on their lips, beard or chin, no food, foam, cream or stains. Quick knowing glances, a hand at the small of the back, a quiet toast. Tasteful and elegant; never cruel.
+
+=== PHYSICS AND REALISM ===
+Real weight, mass and momentum: people and animals move, slide and stop on believable paths; nothing floats or hangs in the air. The magic ice looks like real, clear, sparkling ice and never hurts anyone: anyone or anything touched by it is perfectly fine a moment later. Real, detailed locations; real people with ordinary faces who react naturally. Five fingers on every hand; faces never warp or morph; objects never change size or melt; no text, logos or readable signs anywhere.
+
+=== THE CAMERA ===
+A professional cinema camera, operated by hand: gentle natural micro-shakes, a jolt on each impact, snap zooms and whip pans only where the scene asks for them; shallow depth of field, natural motion blur, rich film colour. Never slow motion, never sped up. No cuts or angles other than the ones the scene describes.
+
+=== SOUND AND BANS ===
+Real location sound only: the ambience of the place, footsteps, fabric, the crackle of ice, impacts, animal sounds, short natural gasps, shouts and laughter. NO MUSIC. No dialogue, no narration: nobody speaks any words. No blood, wounds or injuries: everyone ends up startled but fine. No CGI look, no video-game look, no cartoon look, no plastic skin, no beauty smoothing.
+
+==============================================================================
+BLOQUE BASE CORTO (solo para la escena 4)
+==============================================================================
+
+A shot from a funny, glossy, big-budget live-action fairy-tale comedy set in the modern world, in which a spoiled fairy-tale princess is the target of elegant, harmless pranks. Photorealistic cinematic live-action footage of real people in real places, vertical 9:16. Playful and mischievous like a family film, never dark: nobody is ever hurt.
+
+Every person moves like a real human being filmed in real life, at natural real-life speed: real footsteps and weight shifts, relaxed shoulders, hands and fingers that work, breathing, blinking, clothes and hair that move. Nobody slides, glides or moves like a puppet or a video-game character. Nothing is sped up.
+
+=== PHYSICS AND REALISM ===
+Real weight, mass and momentum: people and animals move, slide and stop on believable paths; nothing floats or hangs in the air. The magic ice looks like real, clear, sparkling ice and never hurts anyone: anyone or anything touched by it is perfectly fine a moment later. Real, detailed locations; real people with ordinary faces who react naturally. Five fingers on every hand; faces never warp or morph; objects never change size or melt; no text, logos or readable signs anywhere.
+
+=== THE CAMERA ===
+A professional cinema camera, operated by hand: gentle natural micro-shakes, a jolt on each impact, snap zooms and whip pans only where the scene asks for them; shallow depth of field, natural motion blur, rich film colour. Never slow motion, never sped up. No cuts or angles other than the ones the scene describes.
+
+=== SOUND AND BANS ===
+Real location sound only: the ambience of the place, footsteps, fabric, the crackle of ice, impacts, animal sounds, short natural gasps, shouts and laughter. NO MUSIC. No dialogue, no narration: nobody speaks any words. No blood, wounds or injuries: everyone ends up startled but fine. No CGI look, no video-game look, no cartoon look, no plastic skin, no beauty smoothing.
+
+==============================================================================
+ESCENA 1 · EL MURO DE HIELO
+==============================================================================
+
+=== THE SCENE: THE ICE WALL (0.0s–6.0s) ===
+A comedy chase, like a family film: nobody is hurt. A wide, sunny avenue lined with tall palm trees and pale elegant shop fronts. THE RIVAL PRINCESS is exactly the woman of IMAGE 4 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, loose saffron-orange trousers, gold slippers): she flies sitting cross-legged on a FLYING CARPET, a real thick woven carpet of deep red and gold that floats about one and a half metres above the road. THREE SHOTS with hard cuts at 2.6s and 4.4s.
+- 0.0s–2.0s, SHOT A, wide, from the pavement: the rival princess comes flying fast down the middle of the avenue on her carpet, straight towards the camera, her ponytail streaming behind her, looking back over her shoulder; two police cars with flashing lights follow her at a distance. At the right side of the frame, in the foreground, THE QUEEN (left) and THE HERO (right) stand on the pavement with their backs to the camera, calmly watching her come.
+- 1.5s–1.9s: THE QUEEN lifts one hand with a small elegant flick.
+- 2.0s–2.6s: a huge wall of clear, sparkling ice, as tall as a house, shoots up out of the road right across the whole avenue.
+- 2.6s–4.4s, SHOT B, from the side, on the other side of the wall: the carpet brakes hard in the air, bumps softly against the ice wall at 3.0s and drops flat onto the road with the princess still sitting on it; she tips forward and lands face first in a soft heap of fresh snow at the foot of the wall (3.4s); at about 4.0s she lifts her head, perfectly unharmed, with a little pile of snow on her hair and an outraged pout.
+- 4.4s–6.0s, SHOT C, a medium shot of the couple from the front, THE HERO on the left and THE QUEEN on the right: THE QUEEN blows the frost off her fingertips like a gunslinger; THE HERO watches her do it with a slow, proud half smile; then both look straight into the lens, cool and unbothered.
+SOUND: wind, police sirens far behind, the deep crackle of ice growing, a soft thump, a muffled squeal in the snow, the couple's quiet amused breath. No dialogue, no music.
+
+==============================================================================
+ESCENA 2 · EL BESO CONGELADO
+==============================================================================
+
+=== THE SCENE: THE FROZEN KISS (0.0s–6.0s) ===
+A slapstick comedy scene, like a family film: nobody is hurt. TWO SHOTS with one hard cut at 3.0s.
+THE RIVAL PRINCESS is exactly the woman of IMAGE 4 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, loose saffron-orange trousers). Her BOYFRIEND: a handsome young man with dark curly hair, a white shirt with rolled sleeves and a burgundy waistcoat.
+- 0.0s–1.0s, SHOT A, a medium shot in profile, in a sunny courtyard in front of dark wooden shutters: the rival princess (left) and her boyfriend (right) stand face to face, very close; she closes her eyes, puckers her lips and leans in to give him a little kiss.
+- 1.0s: with a sharp crackle, a tall block of clear, sparkling ice appears around the boyfriend, like a glass display case: he stands inside it, perfectly fine, comfortable and unharmed, his eyebrows raised in mild surprise, blinking calmly behind the ice.
+- 1.3s–1.8s: with her eyes still closed, she plants her kiss on the cold ice.
+- 1.8s–3.0s: she opens her eyes, sees the ice, jumps back half a step and claps both hands over her mouth, eyes wide.
+- 3.0s–6.0s, SHOT B, looking up at a stone balcony on a pale elegant facade: THE HERO (left) and THE QUEEN (right) lean on the balustrade side by side, looking down at the courtyard. THE QUEEN laughs quietly behind her hand (3.4s–4.5s). THE HERO, calm and smug, holds an iced coffee; at 4.2s he lifts it a little towards the courtyard below, like a toast. At 5.0s they turn their heads and look at each other with the same slow, satisfied smirk.
+SOUND: birds, a fountain far away, a sharp crackle of ice, a tiny kiss on ice, a muffled gasp, the queen's soft laugh, the clink of ice cubes in his cup. No dialogue, no music.
+
+==============================================================================
+ESCENA 3 · EL TIGRE CONGELADO
+==============================================================================
+
+=== THE SCENE: THE FROZEN TIGER (0.0s–6.0s) ===
+A comedy scene, like a family film: nobody is hurt and the tiger is a gentle pet. A bright patio with white walls, blue patterned tiles and pink flowers. THE RIVAL PRINCESS is exactly the woman of IMAGE 4 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, loose saffron-orange trousers). THE TIGER is her big pet Bengal tiger, which THE QUEEN has FROZEN: it is now an ICE TIGER, alive but frozen over from nose to tail: its whole body is encrusted in thick, glittering blue-white ice and frost, like a tiger carved out of ice, with only a hint of its orange and black stripes showing through; long icicles hang from its jaw, whiskers and ears, its eyes glow a pale icy white, and freezing mist pours off it. FOUR SHOTS with hard cuts at 1.6s, 3.2s and 4.2s.
+- 0.0s–1.6s, SHOT A, from behind the rival princess: she walks up to a heavy arched wooden door and pulls it open (0.5s–1.1s); inside the room, in a cloud of cold mist, stands her tiger, completely frozen over in ice, looking straight at her; she stiffens.
+- 1.6s–3.2s, SHOT B, a close-up of the ice tiger from the front, its fur stiff with ice, icicles on its jaw, eyes glowing white: it opens its mouth in one big theatrical roar that blows out a cloud of freezing mist and snowflakes (2.0s).
+- 3.2s–4.2s, SHOT C, a close-up of the rival princess: she claps both hands over her mouth, eyes huge.
+- 4.2s–6.0s, SHOT D, a medium shot inside the room, as she sees it: the ice tiger, still covered in ice and icicles, now sits obediently on the left like a huge guard dog. THE HERO stands in the middle, right beside it, relaxed and completely in charge, resting one gloved hand on top of the tiger's icy head; the tiger sits perfectly still for him, breathing mist. THE QUEEN stands on the right, leaning her shoulder against him. At 5.2s THE HERO raises his eyes straight to the lens with a calm, cool half smile; THE QUEEN smirks too.
+SOUND: birds in the patio, the creak of the heavy door, a crackle of ice, one big tiger roar with an icy hiss, a muffled gasp, then a low rumbling growl. No dialogue, no music.
+
+==============================================================================
+ESCENA 4 · LA LLAMADA (sin ti ni la reina: usa el bloque base corto)
+==============================================================================
+
+=== THE SCENE: THE PHONE CALL (0.0s–4.0s) ===
+A comedy scene, like a family film. The only characters in this scene are THE RIVAL PRINCESS and THE SNOWMAN.
+THE RIVAL PRINCESS is exactly the woman of IMAGE 1 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, large gold hoop earrings). THE SNOWMAN is exactly the snowman of IMAGE 2 (three balls of real snow, a carrot nose, a coal smile, big black sunglasses, twig arms).
+ONE continuous shot from the front passenger seat of a parked luxury car with a beige leather interior, on a sunny day, a shopping-centre car park outside the windows. The rival princess sits in the driver's seat, seen in three-quarter view, with her side window right behind her.
+- 0.0s–2.5s: she is having a dramatic, spoiled little meltdown on the phone: she holds a mobile phone to her ear with one hand and presses the other hand to her forehead, shaking her head, her face scrunched up in an exaggerated, comic sob.
+- 1.7s–2.3s: outside her window, right behind her, THE SNOWMAN slowly rises into view from below, like a lift, until his whole head with the big black sunglasses and the carrot nose fills the window. She has not seen him yet.
+- 2.7s: she turns her head towards the window and sees him, nose to nose through the glass.
+- 3.1s–4.0s: she jumps away from the window towards the camera with her mouth wide open in a comic scream, the phone slipping from her hand; the snowman just stares at her, perfectly still, cool behind his sunglasses.
+SOUND: the muffled quiet of a parked car, her exaggerated sobbing with no words, a tiny tap on the glass, a short comic shriek. No dialogue, no music.
+
+==============================================================================
+ESCENA 5 · LA ALFOMBRA EN LLAMAS
+==============================================================================
+
+=== THE SCENE: THE BURNING CARPET (0.0s–8.0s) ===
+A funny, light-hearted scene from a family fairy-tale comedy, played for laughs like a children's pantomime: a playful prank with a magic carpet. Everybody is safe and comfortable: the little fire stays on the carpet, well away from everyone, like a campfire. A clean, empty concrete warehouse with a big metal roller door and strip lights. THE RIVAL PRINCESS is exactly the woman of IMAGE 4 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, loose saffron-orange trousers). THE SNOWMAN is exactly the snowman of IMAGE 5 (three balls of real snow, a carrot nose, a coal smile, big black sunglasses). The rival princess sits on a plain wooden chair, kept in her seat by a few loops of soft rope round her waist, as in a children's theatre play: she is perfectly fine and comfortable, just very indignant. On the floor in front of everyone lies her flying carpet of deep red and gold, spread out flat. FOUR SHOTS with hard cuts at 2.0s, 3.6s and 4.8s.
+- 0.0s–2.0s, SHOT A, wide: the carpet in the foreground; behind it, from left to right: the snowman, THE HERO, THE QUEEN, and the rival princess on her chair. THE QUEEN, with a sweet little smile, holds up a lit match and lets it drop onto the carpet (0.7s–1.1s); the carpet catches fire and bright orange flames rise from it (1.1s–2.0s). THE HERO watches calmly, hands clasped behind his back, with a small smirk.
+- 2.0s–3.6s, SHOT B, a close-up of the rival princess on her chair, the orange glow of the fire on her face: she gasps, mouth wide open in comic disbelief, wriggles on her chair, then turns her head sharply towards THE QUEEN and shouts her line at her.
+- 3.6s–4.8s, SHOT C, from the side: the rival princess in the foreground seen from behind on her chair, the burning carpet in the middle, and beyond the flames THE QUEEN and THE HERO standing side by side, looking at her, unbothered; the snowman beside them.
+- 4.8s–8.0s, SHOT D, a close-up of THE QUEEN's face, with THE HERO just behind her shoulder on the left. THE QUEEN'S ACTING IS THE WHOLE POINT OF THIS SHOT, big and theatrical: first she looks at the princess with a trembling lower lip and a sad little pout (4.8s–5.4s); then she bows her head and rubs both eyes with her fists like a crying child, shoulders shaking with pretend sobs (5.4s–6.4s); then she drops her fists and the whole act at once and bursts into loud, teasing laughter, head thrown back, eyes squeezed shut, a huge open-mouthed grin (6.5s–7.6s). THE HERO watches her performance with a slow half smile, chuckles quietly (6.8s) and then looks straight into the lens with one raised eyebrow (7.4s).
+THE ONLY SPOKEN WORDS IN THIS SCENE (the one exception to the no-dialogue rule): at 2.4s–3.4s the rival princess shouts, in clear Latin American Spanish, in an indignant young woman's voice: «¡Eres un monstruo!». Nobody else says any words.
+SOUND: the echo of the empty warehouse, the scratch and hiss of a match, a whoosh of flames, crackling fire, her gasp and her one shouted line, the queen's pretend sobs turning into loud teasing laughter, his quiet chuckle. No music.
+
+==============================================================================
+ESCENA 6 · EL YATE Y EL ANCLA
+==============================================================================
+
+=== THE SCENE: THE YACHT AND THE ANCHOR (0.0s–6.0s) ===
+A classic comedy-villain gag from a family fairy-tale film, played for laughs like an old pirate cartoon: walking the plank. Nobody is hurt: it is slapstick, she only gets very wet. The sunny deck of a big white luxury yacht on a calm blue sea. A wooden plank sticks out from the front of the deck over the water. THE RIVAL PRINCESS is exactly the woman of IMAGE 4 (very long black wavy hair in a high ponytail with gold bands, a saffron-orange silk tunic with gold embroidery, loose saffron-orange trousers). THE SNOWMAN is exactly the snowman of IMAGE 5 (three balls of real snow, a carrot nose, big black sunglasses). A heavy black iron ANCHOR hangs on a thick chain just under the end of the plank; the other end of the chain runs up onto the plank and is fastened round the rival princess's ankle with an iron cuff, like in a pirate cartoon. FOUR SHOTS with hard cuts at 1.8s, 3.0s and 4.2s.
+- 0.0s–1.8s, SHOT A, from behind the couple: in the foreground, seen from the back, THE HERO (left) and THE QUEEN (right) stand on the deck, each holding a glass of champagne. Between them, a few metres ahead, the rival princess stands at the very end of the plank, facing them, the chain at her feet, her hands pressed together, begging with a pleading, comic pout, wobbling a little.
+- 1.8s–3.0s, SHOT B, a close-up of the rival princess at the end of the plank: hands together, big begging eyes, she sways to keep her balance and glances down at the chain on her ankle.
+- 3.0s–4.2s, SHOT C, a medium shot of the couple from the front, THE QUEEN on the left and THE HERO on the right. Beside THE QUEEN stands a white pedestal with one big round RED BUTTON on top. She gives the princess a sweet little goodbye wave with her fingers (3.1s–3.5s) and then presses the button with one finger (3.6s). THE HERO, calm and amused, raises his champagne glass in a toast (3.9s).
+- 4.2s–6.0s, SHOT D, from the side, low over the water: the black anchor hangs on its chain under the end of the plank, the princess standing above it (4.2s–4.5s). At 4.5s the anchor is released: it drops, hits the sea with a splash (4.8s) and sinks, the chain rattling out after it. At 4.95s the chain goes tight and pulls her by the ankle: she is whisked off the end of the plank with a comic yelp, arms windmilling, and plunges into the sea with one huge white splash (5.6s). The shot ends on the big splash and the rings spreading on the empty water: she does NOT come back up in this shot.
+SOUND: gentle waves, seagulls, a soft click of the button, a heavy clunk, an iron chain rattling fast, a short comic squeal, one huge splash, the clink of two glasses. No dialogue, no music.
+
+==============================================================================
+ESCENA 7 · LOS TRONOS (encima va tu voz en off)
+==============================================================================
+
+=== THE SCENE: THE THRONE ROOM (0.0s–8.0s) ===
+A light comedy scene, like a family film. A grand, cosy private hall at night: dark blue walls, tall bookshelves, a lit fireplace on the left, a big crystal chandelier, a dark red rug. On the wall behind them, hung in a gold frame like a hunting trophy, is the rival's flying carpet of deep red and gold. Two big thrones of midnight-blue velvet and carved gold stand side by side: THE QUEEN sits on the left one and THE HERO sits on the right one, both fully dressed in their usual clothes, relaxed and regal, each with a crystal glass. THE SNOWMAN is exactly the snowman of IMAGE 4 (three balls of real snow, a carrot nose, a coal smile, big black sunglasses): he stands beside the queen's throne on the left, as tall as a child. On the floor at the right, at THE HERO's feet, lies a big, real, living white snow tiger with pale grey stripes and frost on its fur, dozing like a house cat. ONE continuous shot, moving in very slowly.
+- 0.0s–1.5s: they look at each other with cool, satisfied smiles and raise their glasses.
+- 1.6s–1.9s: the glasses meet in a quiet toast between the two thrones.
+- 1.9s–3.0s: they each take a small sip and lower the glasses to the armrests.
+- 3.0s–3.5s: he rests his gloved hand on top of her hand on the armrest between them.
+- about 4.5s: THE HERO turns his face to the camera. About 5.3s: THE QUEEN turns to the camera too, with a soft triumphant smile.
+- about 6.3s: he gives a calm, confident half smile straight at the lens and winks.
+HE DOES NOT SPEAK: his lips never form words; he only smiles, because a voice-over will be added later. She does not speak either.
+SOUND: the crackle of the fire, the delicate clink of two glasses, the slow breathing of the sleeping tiger. No dialogue, no music.
